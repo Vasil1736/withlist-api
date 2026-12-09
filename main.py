@@ -23,7 +23,6 @@ from crud import (
     get_item_statuses
 )
 
-Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="Wish List API", version="1.0.0")
 
